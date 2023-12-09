@@ -1,0 +1,1 @@
+On this page, user will be able to see details related to particular item.
